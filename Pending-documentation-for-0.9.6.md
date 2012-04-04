@@ -12,4 +12,11 @@
 
 - issue 736: send email if RangeServer is down
 
+- Failover:
 
+        Hypertable.Failover.GracePeriod needs documentation
+            default value is 3 mins - 30 seconds is also enough?
+        remove these??
+            Hyperspace.KeepAlive.Interval=30000
+            Hyperspace.Lease.Interval=1000000
+            Hyperspace.GracePeriod=200000
