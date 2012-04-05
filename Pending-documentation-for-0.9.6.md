@@ -20,3 +20,5 @@
             Hyperspace.KeepAlive.Interval=30000
             Hyperspace.Lease.Interval=1000000
             Hyperspace.GracePeriod=200000
+
+- issue 775: new dependency to libedit (libedit-devel)
