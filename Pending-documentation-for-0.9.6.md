@@ -22,3 +22,9 @@
             Hyperspace.GracePeriod=200000
 
 - issue 775: new dependency to libedit (libedit-devel)
+
+- issue 783: new option to set the disk limit (Hypertable.Master.DiskThreshold.Percentage)
+
+        i32()->default_value(90),
+        Stop assigning ranges to RangeServers if disk usage is above this threshold
+
