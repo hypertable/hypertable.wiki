@@ -7,7 +7,7 @@
   * Update the `CHANGES` file with the list of changes for the release
   * Modify the `CMakeLists.txt` file to include the new version number
   * Update version number in `conf/cluster.def-EXAMPLE`
-  * Check in these changes with log message `Updated for $VERSION release`
+  * Check in these changes with log message `Updated for 0.9.x.x release`
 3. Merge all changes into `master` branch
 4. Tag release
 <pre>
