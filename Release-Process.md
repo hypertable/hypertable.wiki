@@ -40,21 +40,25 @@ git push --tags
       ~/src/hypertable/bin/src-utils/htpkg --srcdir ~/src/hypertable --thriftdir /usr/src/thrift PackageMaker</pre>
   </li>
 </ul>
-7. Create source tarball
+7. Upload Python client to Python Package Index
+<pre>
+cd /opt/hypertable/0.9.x.x/lib/py
+python setup.py sdist register upload
+</pre>
+8. Create source tarball
   <pre>git archive --format=tar --prefix=hypertable-0.9.x.x/ v0.9.x.x | gzip -9 > ~/tmp/hypertable-0.9.x.x-src.tar.gz</pre>
   Note: gzip compress better than bzip2 for hypertable source; the trailing / in the prefix is important.
-8. Build source documentation
+9. Build source documentation
   <pre>cd ~/build/hypertable/release
   make doc
   cd doc
   tar czvf ~/0.9.x.x-src.tgz html
   </pre>
-9. Create release directory on www.hypertable.com machine
+10. Create release directory on www.hypertable.com machine
   <pre>mkdir ~/download.hypertable.com/packages/0.9.x.x</pre>
-10. Upload all tarballs to release directory on www.hypertable.com
+11. Upload all tarballs to release directory on www.hypertable.com
   <pre>scp-to-website &lt;tarball> '~/download.hypertable.com/packages/0.9.x.x/'</pre>
-11. Upload CHANGES and cluster.def files to release directory on www.hypertable.com
+12. Upload CHANGES and cluster.def files to release directory on www.hypertable.com
   <pre>cd ~/src/hypertable
   scp-to-website CHANGES '~/download.hypertable.com/packages/0.9.x.x/'
   scp-to-website conf/cluster.def-EXAMPLE '~/download.hypertable.com/packages/0.9.x.x/cluster.def'</pre>
-12. 
